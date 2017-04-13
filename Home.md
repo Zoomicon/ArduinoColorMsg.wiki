@@ -1,4 +1,5 @@
 **Project Description**
+
 Information (color) reception & decoding demonstration project. Using Arduino Uno with Adafruit Color Sensor input, LCD 16x2, 3 LEDs, Speaker and Serial outputs
 
 
