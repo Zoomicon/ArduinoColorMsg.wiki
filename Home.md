@@ -5,6 +5,6 @@ Information (color) reception & decoding demonstration project. Using Arduino Un
 
 **Photos**
 
-![](Photos/ColorMsg_Breadboard_20160207a.jpg)
+![](https://github.com/Zoomicon/ArduinoColorMsg/blob/master/Photos/ColorMsg_Breadboard_20160207a.jpg)
 
-![](http://download-codeplex.sec.s-msft.com/Download/SourceControlFileDownload.ashx?ProjectName=arduinocolormsg&changeSetId=e73e5a5b9a4a5916bd2ef2e187168ff1efadfdf0&itemId=Photos%2fColorMsg_Breadboard_20160207b.jpg)
+![](https://github.com/Zoomicon/ArduinoColorMsg/blob/master/Photos/ColorMsg_Breadboard_20160207b.jpg)
